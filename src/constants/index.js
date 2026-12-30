@@ -5,24 +5,26 @@ import {
   web,
   javascript,
   typescript,
-  html,
-  css,
   reactjs,
-  redux,
   tailwind,
   nodejs,
   mongodb,
-  git,
-  figma,
   docker,
-  meta,
-  starbucks,
-  tesla,
-  shopify,
-  carrent,
-  jobit,
-  tripguide,
-  threejs,
+  java,
+  spring,
+  postgresql,
+  redis,
+  nextjs,
+  aws,
+  skyworld,
+  chumz,
+  poahelpLogo,
+  mmarau,
+  poahelp,
+  drivingschool,
+  calabash,
+  inventory,
+  mmarautech,
 } from "../assets";
 
 export const navLinks = [
@@ -40,9 +42,28 @@ export const navLinks = [
   },
 ];
 
+export const socialLinks = [
+  {
+    name: "Email",
+    url: "mailto:mainajames16972@gmail.com",
+  },
+  {
+    name: "LinkedIn",
+    url: "https://linkedin.com/in/james-maina-4a9abb280",
+  },
+  {
+    name: "GitHub",
+    url: "https://github.com/toshmaina",
+  },
+];
+
 const services = [
   {
-    title: "Web Developer",
+    title: "Backend Engineer",
+    icon: backend,
+  },
+  {
+    title: "Full-Stack Web Developer",
     icon: web,
   },
   {
@@ -50,215 +71,232 @@ const services = [
     icon: mobile,
   },
   {
-    title: "Backend Developer",
-    icon: backend,
-  },
-  {
-    title: "Content Creator",
+    title: "AI & LLM Integrations",
     icon: creator,
   },
 ];
 
+// Each technology renders its own WebGL canvas in Tech.jsx. Keep this list
+// around 13 items so the page stays under the browser's WebGL context limit.
 const technologies = [
   {
-    name: "HTML 5",
-    icon: html,
+    name: "Java",
+    icon: java,
   },
   {
-    name: "CSS 3",
-    icon: css,
-  },
-  {
-    name: "JavaScript",
-    icon: javascript,
+    name: "Spring Boot",
+    icon: spring,
   },
   {
     name: "TypeScript",
     icon: typescript,
   },
   {
-    name: "React JS",
-    icon: reactjs,
-  },
-  {
-    name: "Redux Toolkit",
-    icon: redux,
-  },
-  {
-    name: "Tailwind CSS",
-    icon: tailwind,
+    name: "JavaScript",
+    icon: javascript,
   },
   {
     name: "Node JS",
     icon: nodejs,
   },
   {
+    name: "React JS",
+    icon: reactjs,
+  },
+  {
+    name: "Next JS",
+    icon: nextjs,
+  },
+  {
+    name: "Tailwind CSS",
+    icon: tailwind,
+  },
+  {
+    name: "PostgreSQL",
+    icon: postgresql,
+  },
+  {
+    name: "Redis",
+    icon: redis,
+  },
+  {
     name: "MongoDB",
     icon: mongodb,
   },
   {
-    name: "Three JS",
-    icon: threejs,
-  },
-  {
-    name: "git",
-    icon: git,
-  },
-  {
-    name: "figma",
-    icon: figma,
-  },
-  {
-    name: "docker",
+    name: "Docker",
     icon: docker,
+  },
+  {
+    name: "AWS",
+    icon: aws,
   },
 ];
 
 const experiences = [
   {
-    title: "React.js Developer",
-    company_name: "Starbucks",
-    icon: starbucks,
-    iconBg: "#383E56",
-    date: "March 2020 - April 2021",
+    title: "Software Engineering Intern",
+    company_name: "Skyworld Limited · Nairobi, Kenya",
+    icon: skyworld,
+    iconBg: "#BAE4FA",
+    date: "July 2026 - Present",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Developing backend systems with Java and Undertow, building enterprise-grade server-side logic and RESTful API endpoints.",
+      "Designing normalised PostgreSQL schemas from business requirements using Entity Relationship Diagrams (ERDs).",
+      "Built and maintain an inventory management system spanning 54 tables and 70 API endpoints using raw Java, raw SQL, Undertow, and PostgreSQL.",
+      "Cut API latency by 25% with HikariCP connection pooling, a further 30% with targeted indexes, and another 23% by deploying PgBouncer.",
+      "Set up Percona Monitoring and Management (PMM) for database observability, tracking query performance and connection health in production.",
     ],
   },
   {
-    title: "React Native Developer",
-    company_name: "Tesla",
-    icon: tesla,
-    iconBg: "#E6DEDD",
-    date: "Jan 2021 - Feb 2022",
+    title: "Full-Stack Engineer (Personal Project)",
+    company_name: "PoaHelp",
+    icon: poahelpLogo,
+    iconBg: "#BAC8D3",
+    date: "Sep 2025 - Apr 2026",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Architected and shipped a teletherapy platform: a Node.js/TypeScript REST API, a Next.js web dashboard live in production, and a React Native patient app in user acceptance testing.",
+      "Implemented M-Pesa payments with the Safaricom Daraja API (STK Push and B2C disbursements with escrow logic), achieving a 98% webhook confirmation success rate with atomic PostgreSQL updates.",
+      "Built an AI-powered conversational triage agent with LangChain and the OpenAI API, using PostgreSQL session memory and structured JSON output for PHQ-9/GAD-7 scoring.",
+      "Added Redis session caching, real-time chat with Socket.io, WebRTC video calls, Docker containerisation, GitHub Actions CI/CD, and Jest unit/integration tests.",
     ],
   },
   {
-    title: "Web Developer",
-    company_name: "Shopify",
-    icon: shopify,
-    iconBg: "#383E56",
-    date: "Jan 2022 - Jan 2023",
+    title: "Software Engineering Intern",
+    company_name: "Chumz.io · Nairobi, Kenya",
+    icon: chumz,
+    iconBg: "#FFFFFF",
+    date: "May 2025 - Sep 2025",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Developed and shipped Calabash, a cross-platform financial literacy app for Android and iOS built with React Native and Expo.",
+      "Integrated Firebase as the backend for real-time data handling, maintaining data integrity and smooth state transitions.",
+      "Managed a three-stage release pipeline (development, staging, production), generating and testing APK builds at each stage.",
+      "Collaborated with designers, product managers, and engineers in an agile team, contributing to code reviews and sprint planning.",
     ],
   },
   {
-    title: "Full stack Developer",
-    company_name: "Meta",
-    icon: meta,
-    iconBg: "#E6DEDD",
-    date: "Jan 2023 - Present",
+    title: "BSc Computer Science",
+    company_name: "Maasai Mara University · Narok, Kenya",
+    icon: mmarau,
+    iconBg: "#FFFFFF",
+    date: "Aug 2022 - Apr 2026",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Coursework: Advanced Database Systems, Data Structures, Design & Analysis of Algorithms, Operating Systems, Computer Networks, Artificial Intelligence, and Machine Learning.",
+      "Open-source contributor to the Maasai Mara University Tech web app.",
+      "Member of Google Developer Student Clubs (GDSC).",
+      "AWS EKS Cluster certificate from AWS Skill Builder.",
     ],
   },
 ];
 
-const testimonials = [
-  {
-    testimonial:
-      "I thought it was impossible to make a website as beautiful as our product, but Rick proved me wrong.",
-    name: "Sara Lee",
-    designation: "CFO",
-    company: "Acme Co",
-    image: "https://randomuser.me/api/portraits/women/4.jpg",
-  },
-  {
-    testimonial:
-      "I've never met a web developer who truly cares about their clients' success like Rick does.",
-    name: "Chris Brown",
-    designation: "COO",
-    company: "DEF Corp",
-    image: "https://randomuser.me/api/portraits/men/5.jpg",
-  },
-  {
-    testimonial:
-      "After Rick optimized our website, our traffic increased by 50%. We can't thank them enough!",
-    name: "Lisa Wang",
-    designation: "CTO",
-    company: "456 Enterprises",
-    image: "https://randomuser.me/api/portraits/women/6.jpg",
-  },
-];
+// No testimonials yet. The Feedbacks section is hidden in App.jsx until
+// entries are added here.
+const testimonials = [];
 
 const projects = [
   {
-    name: "Car Rent",
+    name: "PoaHelp",
     description:
-      "Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "mongodb",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: carrent,
-    source_code_link: "https://github.com/",
-  },
-  {
-    name: "Job IT",
-    description:
-      "Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location.",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "restapi",
-        color: "green-text-gradient",
-      },
-      {
-        name: "scss",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: jobit,
-    source_code_link: "https://github.com/",
-  },
-  {
-    name: "Trip Guide",
-    description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
+      "Full-stack teletherapy platform with M-Pesa escrow payments, an AI triage agent for PHQ-9/GAD-7 screening, live chat, and WebRTC video sessions.",
     tags: [
       {
         name: "nextjs",
         color: "blue-text-gradient",
       },
       {
-        name: "supabase",
+        name: "nodejs",
         color: "green-text-gradient",
       },
       {
-        name: "css",
+        name: "langchain",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "mpesa",
+        color: "orange-text-gradient",
+      },
+    ],
+    image: poahelp,
+    live_demo_link: "https://poahelp-web-hub.vercel.app",
+  },
+  {
+    name: "Inventory Management System",
+    description:
+      "Enterprise inventory backend at Skyworld with 54 tables and 70 endpoints. Connection pooling, indexing, and PgBouncer cut API latency significantly.",
+    tags: [
+      {
+        name: "java",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "postgresql",
+        color: "green-text-gradient",
+      },
+      {
+        name: "pgbouncer",
         color: "pink-text-gradient",
       },
     ],
-    image: tripguide,
-    source_code_link: "https://github.com/",
+    image: inventory,
+  },
+  {
+    name: "Calabash",
+    description:
+      "Cross-platform financial literacy app for Android and iOS, built at Chumz.io with React Native, Expo, and a Firebase real-time backend.",
+    tags: [
+      {
+        name: "reactnative",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "expo",
+        color: "green-text-gradient",
+      },
+      {
+        name: "firebase",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: calabash,
+  },
+  {
+    name: "Driving School Management",
+    description:
+      "Management system for students, staff, vehicles, branches, and courses, with authentication, payment gateways, and transaction handling.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "springboot",
+        color: "green-text-gradient",
+      },
+      {
+        name: "postgresql",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: drivingschool,
+    live_demo_link: "https://safelink-24fd8.web.app/#/login",
+  },
+  {
+    name: "MMARAU Tech Website",
+    description:
+      "Open-source contributions to the Maasai Mara University tech community web app, maintained by the university's Google Developer Group on Campus.",
+    tags: [
+      {
+        name: "opensource",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "gdg",
+        color: "green-text-gradient",
+      },
+    ],
+    image: mmarautech,
+    source_code_link:
+      "https://github.com/gdgoc-mmarau1/Mmarau-tech-website/graphs/contributors",
   },
 ];
 

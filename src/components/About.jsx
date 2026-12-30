@@ -47,11 +47,15 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
       >
-        I'm a skilled software developer with experience in TypeScript and
-        JavaScript, and expertise in frameworks like React, Node.js, and
-        Three.js. I'm a quick learner and collaborate closely with clients to
-        create efficient, scalable, and user-friendly solutions that solve
-        real-world problems. Let's work together to bring your ideas to life!
+        I'm a full-stack software engineer based in Nairobi, Kenya, who designs,
+        builds, tests, and deploys production web and mobile applications. I
+        work across Java, Spring, Node.js, TypeScript, React, Next.js, and React
+        Native, backed by PostgreSQL, MongoDB, and Redis. I've shipped
+        LLM-powered features with LangChain and the OpenAI API, real-time
+        systems with Socket.io and WebRTC, and M-Pesa payment integrations on
+        AWS and Railway. I'm comfortable working independently or in agile
+        cross-functional teams, and I'm always learning. Let's build something
+        great together!
       </motion.p>
 
       <div className='mt-20 flex flex-wrap gap-10'>
