@@ -40,6 +40,14 @@ const ExperienceCard = ({ experience }) => {
         >
           {experience.company_name}
         </p>
+        {experience.description && (
+          <p
+            className='text-white-100 italic'
+            style={{ margin: "12px 0 0", fontSize: "14px" }}
+          >
+            {experience.description}
+          </p>
+        )}
       </div>
 
       <ul className='mt-5 list-disc ml-5 space-y-2'>
@@ -52,6 +60,19 @@ const ExperienceCard = ({ experience }) => {
           </li>
         ))}
       </ul>
+
+      {experience.stack?.length > 0 && (
+        <div className='mt-5 flex flex-wrap gap-2'>
+          {experience.stack.map((tech) => (
+            <span
+              key={tech}
+              className='bg-tertiary text-secondary text-[12px] font-medium px-3 py-1 rounded-full'
+            >
+              {tech}
+            </span>
+          ))}
+        </div>
+      )}
     </VerticalTimelineElement>
   );
 };
