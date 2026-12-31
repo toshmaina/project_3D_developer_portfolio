@@ -73,7 +73,7 @@ The app uses no real routes. `react-router-dom` only supplies the `<Link to='/'>
 ### Content Lives in `src/constants/index.js`
 Section components map over arrays exported from `constants`. To add or change experiences, projects, technologies, services, or testimonials, **edit the data rather than the JSX**. Data shapes:
 - `technologies`: `{ name, icon }`
-- `experiences`: `{ title, company_name, icon, iconBg, date, points[], description?, stack?[] }`. `description` renders as an italic line under the company name, and `stack` renders as pill tags under the points. Both are optional.
+- `experiences`: `{ title, company_name, icon, iconBg, date, points[], company_url?, description?, stack?[] }`. `company_url` turns the company name into an external link (new tab, with a small link icon). `description` renders as an italic line under the company name, and `stack` renders as pill tags under the points. All three are optional.
 - `projects`: `{ name, description, tags: [{ name, color }], image, source_code_link?, live_demo_link? }`. Both links are optional; `Works.jsx` renders a button only for the links that are present. `tag.color` is a Tailwind class name, such as `"blue-text-gradient"`, defined in `index.css`.
 - `testimonials`: `{ testimonial, name, designation, company, image }`. Currently empty. `App.jsx` renders `Feedbacks` only when the array has entries.
 - `socialLinks`: `{ name, url }`, rendered as links under the Contact heading.

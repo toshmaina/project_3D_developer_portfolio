@@ -136,7 +136,7 @@ const technologies = [
 const experiences = [
   {
     title: "Software Engineering Intern",
-    company_name: "Skyworld Limited · Nairobi, Kenya",
+    company_name: "Sky World Limited · Nairobi, Kenya",
     icon: skyworld,
     iconBg: "#BAE4FA",
     date: "July 2026 - Present",
@@ -166,6 +166,7 @@ const experiences = [
   {
     title: "Software Engineering Intern",
     company_name: "Chumz.io · Nairobi, Kenya",
+    company_url: "https://chumz.io",
     icon: chumz,
     iconBg: "#FFFFFF",
     date: "May 2025 - Sep 2025",
@@ -191,6 +192,7 @@ const experiences = [
   {
     title: "BSc Computer Science",
     company_name: "Maasai Mara University · Narok, Kenya",
+    company_url: "https://www.mmarau.ac.ke",
     icon: mmarau,
     iconBg: "#FFFFFF",
     date: "Aug 2022 - Apr 2026",
@@ -236,7 +238,7 @@ const projects = [
   {
     name: "Inventory Management System",
     description:
-      "Enterprise inventory backend at Skyworld with 54 tables and 70 endpoints. Connection pooling, indexing, and PgBouncer cut API latency significantly.",
+      "Enterprise inventory backend at Sky World Limited with 54 tables and 70 endpoints. Connection pooling, indexing, and PgBouncer cut API latency significantly.",
     tags: [
       {
         name: "java",
