@@ -137,6 +137,7 @@ const experiences = [
   {
     title: "Software Engineering Intern",
     company_name: "Sky World Limited · Nairobi, Kenya",
+    company_url: "https://www.skyworld.co.ke",
     icon: skyworld,
     iconBg: "#BAE4FA",
     date: "July 2026 - Present",
