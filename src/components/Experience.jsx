@@ -8,6 +8,7 @@ import { motion } from "framer-motion";
 import "react-vertical-timeline-component/style.min.css";
 
 import { styles } from "../styles";
+import { link } from "../assets";
 import { experiences } from "../constants";
 import { SectionWrapper } from "../hoc";
 import { textVariant } from "../utils/motion";
@@ -38,7 +39,24 @@ const ExperienceCard = ({ experience }) => {
           className='text-secondary text-[16px] font-semibold'
           style={{ margin: 0 }}
         >
-          {experience.company_name}
+          {experience.company_url ? (
+            <a
+              href={experience.company_url}
+              target='_blank'
+              rel='noopener noreferrer'
+              className='inline-flex items-center gap-1.5 hover:text-white transition-colors'
+            >
+              {experience.company_name}
+              <img
+                src={link}
+                alt=''
+                aria-hidden='true'
+                className='w-3.5 h-3.5 opacity-70'
+              />
+            </a>
+          ) : (
+            experience.company_name
+          )}
         </p>
         {experience.description && (
           <p

@@ -15,7 +15,7 @@
   </g>
   <text x="56" y="170" font-size="58" font-weight="800" fill="#ffffff">Inventory</text>
   <text x="56" y="230" font-size="58" font-weight="800" fill="#ffffff">Management</text>
-  <text x="56" y="275" font-size="24" fill="#ffedd5">54 tables · 70 endpoints · Skyworld</text>
+  <text x="56" y="275" font-size="24" fill="#ffedd5">54 tables · 70 endpoints · Sky World</text>
   <g font-size="20" font-weight="600" fill="#ffffff">
     <rect x="56" y="320" width="88" height="44" rx="22" fill="#ffffff" fill-opacity="0.15"/>
     <text x="100" y="349" text-anchor="middle">Java</text>
